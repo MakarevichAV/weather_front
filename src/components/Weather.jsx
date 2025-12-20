@@ -1,8 +1,8 @@
 import {useSelector} from "react-redux";
 
 const Weather = () => {
-    const message = useSelector(state => state.message)
-    const weather = useSelector(state => state.weatherInfo)
+    const weather = useSelector(state => state.weather);
+    const message = useSelector(state => state.message);
     if (message) {
         return (
             <div className={'error'}>{message}</div>
